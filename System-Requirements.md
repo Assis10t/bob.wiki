@@ -1,7 +1,7 @@
 # System Requirements
 Version 1.0
 
-This is a list of requirements for the minimum viable product. For additional requirements see [here](ADDITIONAL_FEATURES.md)
+This is a list of requirements for the minimum viable product. For additional requirements see [here](Additional-Features)
 
 ## Definitions
 _drop off point_ the area where the user collects the item from
