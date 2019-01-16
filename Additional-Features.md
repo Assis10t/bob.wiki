@@ -1,6 +1,6 @@
 # Additional Features
 
-Below is an informal list of features that go beyond the minimum viable product, for the requirements of the minimum product see [System Requirements](SYSTEM_REQUIREMENTS.md)
+Below is an informal list of features that go beyond the minimum viable product, for the requirements of the minimum product see [System Requirements](System Requirements)
 
 ## Back-end (Server)
 
