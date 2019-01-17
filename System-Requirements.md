@@ -1,4 +1,3 @@
-# System Requirements
 Version 1.0
 
 This is a list of requirements for the minimum viable product. For additional requirements see [here](Additional-Features)
