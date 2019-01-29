@@ -1,13 +1,13 @@
 # **THIS PAGE IS UNDER CONSTRUCTION**
 
 For communicating with the robot, we need a standard set of instructions. These will be sent to the robot via the server in a JSON file. 
-
-Below are a list of commands that will be sent to the robot and what the execution should be:
 # Definitions
 
-**forwards**/**front**: the direction in which the grabber extends 
+**forwards**/**front**: the direction perpendicular to the grabber
 
-# Format
+# Jobs
+
+## Format
 
 Each job will contain the following
 
