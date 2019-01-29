@@ -1,4 +1,4 @@
-# Robot Communication Standard: Jobs
+# Robot Communication Standard: Movement
 (draft)
 
 For communicating with the robot, we need a standard set of instructions. These will be sent to the robot via the server in a JSON file. 
