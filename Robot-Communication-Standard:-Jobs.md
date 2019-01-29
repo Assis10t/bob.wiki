@@ -1,11 +1,10 @@
-# **THIS PAGE IS UNDER CONSTRUCTION**
+# Robot Communication Standard: Jobs
+(draft)
 
 For communicating with the robot, we need a standard set of instructions. These will be sent to the robot via the server in a JSON file. 
-# Definitions
+## Definitions
 
 **forwards**/**front**: the direction perpendicular to the grabber
-
-# Jobs
 
 ## Format
 
@@ -19,7 +18,7 @@ Each job will contain the following
 | end_state       | The state which the robot should assume once finished            |
 | instruction_set | A array of instruction which the robot should complete in order  |
 
-### Example Job
+#### Example Job
 ```json
 {
    "id":"1234",
@@ -45,13 +44,13 @@ Each job will contain the following
    ]
 }
 ```
-# Commands
-## move
-### Description
+## Commands
+### move
+#### Description
 
 This command moves the wheel base of the robot a set number of blocks in a set direction.
 
-### Parameters
+#### Parameters
 
 _blocks_:
 the number of blocks in the grid the robot should move. Always greater than 0.
@@ -62,7 +61,7 @@ _direction_: the direction to move relative to the front of the robot. Always on
  * `left`      
  * `right`     
 
-### Example Instruction 
+#### Example Instruction 
 
 **Input**
 ```json
@@ -80,17 +79,19 @@ _direction_: the direction to move relative to the front of the robot. Always on
 
 The robot moves 3 blocks forwards
 
-## lift
+***
 
-### Description
+### lift
+
+#### Description
 
 Raises and lowers the lift
 
-### Parameters
+#### Parameters
 
 _height_ -> the height at which the robot should raise its lift to. 0 is the bottom shelf. 
 
-### Example Instruction
+#### Example Instruction
 
 **Input**
 
@@ -109,13 +110,15 @@ _height_ -> the height at which the robot should raise its lift to. 0 is the bot
 
 The robot moves it's lift to be in line with the second
 
-## grab
+***
 
-### Description
+### grab
+
+#### Description
 
 The robot extends its grabbing mechanism and loads the item on the current shelf.
 
-### Example Instruction
+#### Example Instruction
 
 ```json
 {
