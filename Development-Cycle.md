@@ -16,9 +16,10 @@ An issue represents some work that needs to be done. It can be assigned to yours
 ### Create Branch
 When you want to start doing the work, you need to create a branch for it first. 
 ```bash
-git checkout beta     # Switch to the branch you'll be starting off of.
-git pull              # Make sure you have the latest version of that branch.
-git checkout -b i18   # The branch name should be "i" followed by the issue number to make keeping track of it easier.
+git checkout beta                  # Switch to the branch you'll be starting off of.
+git pull                           # Make sure you have the latest version of that branch.
+git checkout -b i18-add-balloons   # The branch name should be "i" followed by the issue number and a few words to describe the issue.
+                                   # Make sure you use dashes (-) instead of spaces in branch names.
 ```
 ### Commit & Push
 As you're doing the work, make sure you're making frequent commits. Ideally, each commit will represent a small change you made, and someone looking at your commit messages will have a general idea of what you were doing. 
